@@ -129,10 +129,10 @@ const Page = () => {
           <SectionDescription>Track responsible deep learning progress at our hub on <a href="https://hf.co/darkshapes" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:text-blue-600">HuggingFace↗</a>.</SectionDescription>
         </section>
         <section id="chat">
-          <SectionDescription>Join us on <a href="https://discord.gg/RYaJw9mPPe" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:text-blue-600">Discord↗</a>.</SectionDescription>
+          <SectionDescription>Join us on <a href="https://discord.gg/CsCSKmx3q2" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:text-blue-600">Discord↗</a>.</SectionDescription>
         </section>
         <section id="documentation">
-          <SectionDescription className="md:mb-10">Scan our API <a href="/docs" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:text-blue-600">Documentation↗</a>.</SectionDescription>
+          <SectionDescription className="md:mb-10">Reference our API <a href="/docs" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:text-blue-600">Documentation↗</a>.</SectionDescription>
         </section>
       </Content>
     </Container>
